@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0e7ff, #f5f3ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #111827;
+}
+
+/* MAIN LAYOUT */
+.main-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 55%;
+}
+
+/* RIGHT SIDE (CHART) */
+.right {
+  width: 45%;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* MAIN CARD */
+.container {
+  width: 460px;
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* TITLES */
+h1, h2, h3, p {
+  color: #111827;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  color: #111827;
+  background: #f9fafb;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.3);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* SUMMARY */
+.summary-container {
+  display: flex;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  color: white;
+  text-align: center;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.card h3 {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.card p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  margin-top: 18px;
+}
+
+li {
+  background: #f8fafc;
+  color: #111827;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #3b82f6;
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  background: #eef2ff;
+}
+
+/* DELETE BUTTON */
+li button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+li button:hover {
+  background: #b91c1c;
+}
+
+/* CATEGORY BADGE */
+.category {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: 8px;
+  color: white;
+}
+
+.category.Food {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.category.Travel {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.category.Shopping {
+  background: linear-gradient(135deg, #f857a6, #ff5858);
+}
+
+.category.Others {
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+}
+
+/* ROOT */
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+}
